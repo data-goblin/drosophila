@@ -93,10 +93,11 @@ Clients that load only servers do not load skills. Copy `skills/` into the folde
 ```yaml
 tested:
   claude plugin validate .:          passes for the plugin and for the marketplace file
+  Claude Code marketplace install:   installs from this repository, finds the three skills and connects to both servers (2.1.352, 2026-12-29)
   scripts/probe.ts:                  both servers answer initialize and tools/list, versions and tool names match plugin.config.json
   skills claims:                     resolve dilp2 returns Lip2 first, Ilp2 is FBgn0036046, get_stocks gal4_only gives Bloomington 37516 and 48030 (FlyBase FB2026_04, 2026-12-29)
 not tested:
-  loading in a running session of: Claude Code (marketplace install), Codex, Cursor, Antigravity, Gemini CLI, VS Code, OpenCode
+  loading in a running session of: Codex, Cursor, Antigravity, Gemini CLI, VS Code, OpenCode
   custom connectors in: claude.ai, Claude Desktop, ChatGPT
   every file in clients/ is written from the client's documentation and was not loaded by that client
 ```
