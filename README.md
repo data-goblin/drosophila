@@ -1,6 +1,6 @@
 # drosophila
 
-An agent plugin for fruit fly questions. It connects an agent to two read-only servers and teaches it which one to ask:
+A plugin for coding agents that have questions about the fruit fly. It connects the agent to two read-only servers and tells it which one to ask:
 
 - FlyBase, the reference database for fly genes, alleles, stocks and papers (official server, `https://mcp.flybase.org/mcp`).
 - The Drosophila Atlas, a 3D model of the fly from embryo to adult (`https://drosophila-atlas.com/mcp`): body parts and brain regions, development time at a temperature, crosses, driver lines per tissue, and links that open the atlas at a part, an age and a genotype.
@@ -65,7 +65,7 @@ claude plugin validate .
 claude --plugin-dir .
 ```
 
-Codex, Cursor, VS Code agent plugins and other clients that read the Agent Plugins layout take the repository as it is: `plugin.json`, `mcp.json` and `skills/` sit at its root.
+Codex, Cursor, VS Code agent plugins and other clients that read the Agent Plugins layout use the repository as it is, because `plugin.json`, `mcp.json` and `skills/` are at its root. This has not been tested in those clients.
 
 Antigravity:
 
@@ -75,7 +75,7 @@ agy plugin install https://github.com/data-goblin/drosophila
 
 Gemini CLI reads `gemini-extension.json`. Its docs say Antigravity replaced it on 2026-06-18, so use it only where it still runs.
 
-Clients without plugins take one entry per server from `clients/`:
+For clients without plugins, copy the server entries from `clients/`:
 
 ```yaml
 clients/opencode.json:        OpenCode, merge into opencode.jsonc
@@ -110,9 +110,9 @@ bun scripts/sync.ts
 bun scripts/sync.ts --check
 ```
 
-`sync.ts` writes every manifest, the marketplace file and every client entry from that file, and `--check` fails when one is out of date. The skills exist once in `skills/`.
+`sync.ts` writes every manifest, the marketplace file and every client entry from that file, and `--check` fails when one is out of date. There is one copy of the skills, in `skills/`.
 
-A remote server cannot be pinned by a client. `bun scripts/probe.ts` calls `initialize` and `tools/list` on each server and exits with an error when the live version differs from the one in `plugin.config.json`, when a needed tool is missing or when a tool is not marked read-only. Read the changes of a server before you raise its number. To probe another address, for example a test deployment of the atlas server:
+A client cannot pin the version of a remote server. `bun scripts/probe.ts` calls `initialize` and `tools/list` on each server and exits with an error when the live version differs from the one in `plugin.config.json`, when a needed tool is missing or when a tool is not marked read-only. Read the changes of a server before you raise its number. To probe another address, for example a test deployment of the atlas server:
 
 ```bash
 bun scripts/probe.ts drosophila=https://example.com/mcp
@@ -123,7 +123,7 @@ bun scripts/probe.ts drosophila=https://example.com/mcp
 - Requests go to FlyBase and to drosophila-atlas.com. Send gene names, IDs and questions, not personal details.
 - All tools are read-only. The FlyBase tool `blast_submit` only starts a BLAST job on their servers.
 - The atlas server keeps no session and does not log the arguments of a call. It limits each address to 60 calls a minute.
-- The plugin runs no code on your machine except the optional scripts in `scripts/`, which only read `plugin.config.json` and call the servers.
+- The plugin runs no code on your machine by itself. The two scripts in `scripts/` run only when you start them: `sync.ts` writes the manifests from `plugin.config.json`, and `probe.ts` calls the servers.
 - FlyBase asks for questions and feedback through FlyBase Helpmail and posts its status at status.flybase.org.
 
 ## Licence

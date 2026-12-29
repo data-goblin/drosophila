@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "drosophila",
   "version": "0.2.0",
-  "description": "Look up Drosophila genes, alleles, GAL4 lines and stocks in FlyBase, and open the same biology in the 3D Drosophila Atlas, with skills that say which to use and how to ask well.",
+  "description": "Look up fruit fly genes, alleles, GAL4 lines and stocks in FlyBase, and body parts in the 3D Drosophila Atlas. Skills say which server to ask and how.",
   "author": {
     "name": "Kurt Buhler"
   },

@@ -1,6 +1,6 @@
 ---
 name: gal4-lines
-description: Find and describe GAL4 drivers, split-GAL4 combinations and other fly stocks with FlyBase. Use for questions such as which line drives expression in the insulin-producing cells, is there a dilp2-GAL4, which Bloomington stock carries a driver, or how to write a genotype and cite the stock.
+description: Find and report GAL4 drivers, split-GAL4 combinations and other fly stocks with FlyBase. Use it for questions such as which line drives expression in the insulin-producing cells, whether there is a dilp2-GAL4, which Bloomington stock carries a driver, or how to write a genotype and cite the stock.
 ---
 
 # GAL4 lines and stocks

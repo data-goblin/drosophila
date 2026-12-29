@@ -1,6 +1,6 @@
 ---
 name: drosophila-atlas
-description: Use the Drosophila Atlas tools (atlas_link, search, fetch, part_facts, stage_timing, cross, drivers_for_tissue, cite) to show a body part at an age, read what the atlas records about it with references, convert development time between temperatures, run a cross of known alleles and list the driver lines the atlas records for a tissue. Use FlyBase for gene records, stocks and sequences. Use whenever a question names a fly organ, brain region, life stage, hour of development, temperature or a cross.
+description: Use the Drosophila Atlas tools (atlas_link, search, fetch, part_facts, stage_timing, cross, drivers_for_tissue, cite) to link to a body part at an age, read what the atlas records about it with its references, convert development time between temperatures, run a cross of known alleles and list the driver lines for a tissue. Use it when a question names a fly organ, brain region, life stage, hour of development, rearing temperature or cross. Use FlyBase for gene records, stocks and sequences.
 ---
 
 # Drosophila Atlas
@@ -33,7 +33,7 @@ The `drosophila` MCP server of this plugin reads the Drosophila Atlas at drosoph
 
 ## Citing
 
-- Every fact the tools return carries its references. Quote PMID or DOI, and give the link the tool returns.
+- Quote PMID or DOI, and give the link the tool returns.
 - When the tools return no reference, say that the atlas records none for this statement.
 - The atlas combines published data with hand-drawn anatomy and estimated models. Say which kind a statement is when it matters, and point to the primary paper.
 - Do not add references from memory.

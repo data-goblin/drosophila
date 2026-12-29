@@ -1,6 +1,6 @@
 ---
 name: flybase
-description: Use FlyBase well for Drosophila questions. Covers FlyBase identifiers, gene symbols and synonyms (for example dilp2 is Ilp2, FBgn0036046), which tool to call first, how to cite results and how to avoid made-up IDs. Use whenever a task names a fly gene, allele, stock, insertion, FlyBase ID or Drosophila paper.
+description: How to use FlyBase for Drosophila questions. Covers identifiers, gene symbols and synonyms (for example dilp2 is Ilp2, FBgn0036046), which tool to call first, how to cite results and how to avoid made-up IDs. Use it whenever a task names a fly gene, allele, stock, insertion, FlyBase ID or Drosophila paper.
 ---
 
 # FlyBase
@@ -31,7 +31,7 @@ Gene names in fly papers are informal and often old. Call `resolve` with the nam
 ## Symbols and naming
 
 - Dmel is the species code for Drosophila melanogaster. Add a species when you look up other flies.
-- A gene symbol is written in italics in papers. A first letter in capitals means the first mutant was dominant. A protein symbol is usually not in italics.
+- A gene symbol is written in italics in papers. A first letter in capitals means that the first mutant was dominant, or that the gene is named after its product, like Ilp2. A protein symbol is usually not in italics.
 - An allele is written `gene[allele]`, for example `w[1118]` for the white allele 1118. Brackets replace the superscript of printed papers.
 - GAL4 insertions are alleles of the yeast gene and are written `Scer\GAL4[name]`. The construct is written `P{name-GAL4}`.
 - A synonym can belong to many records. A symbol is unique only inside one species and one data class.
