@@ -1,0 +1,56 @@
+{
+  "name": "drosophila",
+  "version": "0.2.0",
+  "description": "Look up Drosophila genes, alleles, GAL4 lines and stocks in FlyBase, and open the same biology in the 3D Drosophila Atlas, with skills that say which to use and how to ask well.",
+  "author": "Kurt Buhler",
+  "license": "MIT",
+  "homepage": "https://drosophila-atlas.com",
+  "keywords": [
+    "drosophila",
+    "flybase",
+    "genetics",
+    "gal4",
+    "anatomy",
+    "atlas",
+    "mcp"
+  ],
+  "servers": {
+    "flybase": {
+      "url": "https://mcp.flybase.org/mcp",
+      "checked": {
+        "serverVersion": "1.2.12",
+        "release": "FB2026_04",
+        "source": "https://github.com/FlyBase/flybase-mcp",
+        "commit": "8815a42cc8",
+        "date": "2026-12-28"
+      },
+      "needs": [
+        "resolve",
+        "search",
+        "get_report",
+        "get_stocks",
+        "validate_ids"
+      ]
+    },
+    "drosophila": {
+      "url": "https://drosophila-atlas.com/mcp",
+      "needs": [
+        "atlas_link",
+        "search",
+        "fetch",
+        "part_facts",
+        "stage_timing",
+        "cross",
+        "drivers_for_tissue",
+        "cite"
+      ],
+      "checked": {
+        "serverVersion": "1.0.0",
+        "release": "none",
+        "source": "https://drosophila-atlas.com/mcp/health",
+        "date": "2026-12-29"
+      }
+    }
+  },
+  "repository": "https://github.com/data-goblin/drosophila"
+}

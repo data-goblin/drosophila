@@ -1,0 +1,20 @@
+{
+  "name": "drosophila",
+  "version": "0.2.0",
+  "description": "Look up Drosophila genes, alleles, GAL4 lines and stocks in FlyBase, and open the same biology in the 3D Drosophila Atlas, with skills that say which to use and how to ask well.",
+  "author": {
+    "name": "Kurt Buhler"
+  },
+  "homepage": "https://drosophila-atlas.com",
+  "license": "MIT",
+  "repository": "https://github.com/data-goblin/drosophila",
+  "keywords": [
+    "drosophila",
+    "flybase",
+    "genetics",
+    "gal4",
+    "anatomy",
+    "atlas",
+    "mcp"
+  ]
+}

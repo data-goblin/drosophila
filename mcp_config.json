@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "flybase": {
+      "serverUrl": "https://mcp.flybase.org/mcp"
+    },
+    "drosophila": {
+      "serverUrl": "https://drosophila-atlas.com/mcp"
+    }
+  }
+}

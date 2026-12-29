@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "flybase": {
+      "type": "http",
+      "url": "https://mcp.flybase.org/mcp"
+    },
+    "drosophila": {
+      "type": "http",
+      "url": "https://drosophila-atlas.com/mcp"
+    }
+  }
+}
